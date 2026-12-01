@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EGEA Araç - Gizlilik Politikası</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--mut:#5b5b66;--line:#e3e3e8;--acc:#d32f2f}
+@media (prefers-color-scheme:dark){:root{--bg:#16161a;--fg:#ececf1;--mut:#a4a4b2;--line:#33333c;--acc:#ff6b6b}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.8rem;line-height:1.25;border-bottom:3px solid var(--acc);padding-bottom:.4em}
+h2{font-size:1.25rem;margin-top:2em}
+a{color:var(--acc)}code{background:var(--line);padding:1px 5px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--line)}hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}
+li{margin:.3em 0}
+</style>
+</head>
+<body><main>
+<h1>EGEA Araç - Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 27 Kasım 2026 · <strong>Uygulama sürümü:</strong> 1.5.0 · <strong>Paket adı:</strong> <code>com.fmndigital.obdegea</code></p>
+<p>Bu politika, Google Play'de yayınlanan <strong>EGEA Araç</strong> (Android) uygulamasının hangi verileri işlediğini, nerede sakladığını ve kimlerle paylaştığını açıklar. Uygulamanın "Geliştirici" olarak adı geçen kişisi, Google Play mağaza sayfasında adı ve iletişim adresi görünen bağımsız geliştiricidir.</p>
+<h2>1. Kısaca</h2>
+<ul>
+<li>Verilerin <strong>telefonunda</strong> saklanır. Hesap açmak gerekmez.</li>
+<li><strong>Reklam yok</strong>, izleme/analitik/çökme raporlama kütüphanesi yok. Verilerini satmayız ve reklam amacıyla paylaşmayız.</li>
+<li><strong>Bulut senkronu varsayılan olarak KAPALIDIR.</strong> Yalnızca sen açarsan çalışır; istediğin an kapatır ve buluttaki verini silebilirsin.</li>
+<li>Hava durumu için yalnızca <strong>yaklaşık konum</strong> (yaklaşık 1 km duyarlıkla) üçüncü taraf bir hava durumu servisine gönderilir.</li>
+</ul>
+<h2>2. Hangi veriler işlenir ve ne için?</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Ne için</th>
+<th>Nerede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Konum (GPS)</strong> - hassas ve yaklaşık</td>
+<td>Seferin rotası, mesafesi, hızı; park yeri; tanımlı yerlere varış/ayrılış uyarısı; hava durumu</td>
+<td>Telefonda. Hava durumu için yalnızca yaklaşık konum Open-Meteo'ya gider</td>
+</tr>
+<tr>
+<td><strong>Arka plan konum</strong></td>
+<td>Uygulama kapalıyken telefon aracın Bluetooth'una bağlanınca seferi otomatik başlatıp bitirmek</td>
+<td>Telefonda. Vermezsen sefer elle başlatılır</td>
+</tr>
+<tr>
+<td><strong>Bluetooth cihaz adı/adresi</strong></td>
+<td>OBD adaptörünü ve aracın Bluetooth'unu tanımak</td>
+<td>Telefonda</td>
+</tr>
+<tr>
+<td><strong>Araç (OBD) verileri</strong> - devir, hız, sıcaklıklar, arıza kodları, kilometre, kontrol ünitesi bilgileri, ham OBD kayıtları</td>
+<td>Canlı gösterge, arıza kodları, DPF/bakım/sağlık analizleri</td>
+<td>Telefonda</td>
+</tr>
+<tr>
+<td><strong>Takvim (isteğe bağlı)</strong></td>
+<td>Günlük brifingde sıradaki randevunu okumak; yalnızca okunur, cihazdan çıkmaz</td>
+<td>Cihazda işlenir, saklanmaz</td>
+</tr>
+<tr>
+<td><strong>Fotoğraf (isteğe bağlı)</strong></td>
+<td>Park fotoğrafı; telefonun kamera uygulamasıyla çekilir</td>
+<td>Telefonda</td>
+</tr>
+<tr>
+<td><strong>Gmail adresi ve uygulama parolası (isteğe bağlı)</strong></td>
+<td>Aylık özet e-postasını <strong>kendi</strong> adresine göndermek</td>
+<td>Telefonda, Android Keystore ile şifreli</td>
+</tr>
+<tr>
+<td><strong>Medya bildirim erişimi (isteğe bağlı)</strong></td>
+<td>Çalan müziği (Spotify) araç ekranında göstermek/yönetmek; diğer bildirimlerin içeriği okunmaz, kaydedilmez</td>
+<td>Cihazda</td>
+</tr>
+<tr>
+<td><strong>Yakıt, bakım, kilometre kayıtları, ayarlar</strong></td>
+<td>Uygulamanın işlevleri</td>
+<td>Telefonda</td>
+</tr>
+</tbody>
+</table>
+<p>Uygulama, <strong>mikrofon, rehber, SMS, arama kaydı</strong> verilerine erişmez; reklam kimliği kullanmaz.</p>
+<h2>3. Cihazdan dışarı çıkan veriler</h2>
+<p>Aşağıdakiler dışında veri telefonundan çıkmaz:</p>
+<ol>
+<li><strong>Hava durumu (Open-Meteo, <code>api.open-meteo.com</code>):</strong> yaklaşık konum (0,01° ≈ 1 km duyarlıkla enlem/boylam) gönderilir. Hesap veya kimlik gönderilmez. Open-Meteo kendi gizlilik koşullarına tabidir (IP adresin teknik olarak görünür).</li>
+<li><strong>Harita (Zaman Çizelgesi ekranı):</strong> rota haritası, <code>unpkg.com</code> üzerinden Leaflet harita kütüphanesini (bütünlük doğrulamalı) ve OpenStreetMap harita karolarını (<code>tile.openstreetmap.org</code>) internetten yükler. Bu sunucular, tıpkı bir web sitesi gibi IP adresini ve görüntülenen harita bölgesini görebilir. Rota noktaların bu sunuculara <strong>gönderilmez</strong>; harita yalnızca yerel olarak çizilir.</li>
+<li><strong>Aylık e-posta raporu (isteğe bağlı):</strong> Gmail adresini ve uygulama parolasını sen girersen, rapor doğrudan Google'ın <code>smtp.gmail.com</code> sunucusu üzerinden (TLS ile) <strong>kendi belirlediğin alıcıya</strong> gönderilir.</li>
+<li><strong>Yerel ağdaki bilgisayar (isteğe bağlı):</strong> Ayarlar'da bir PC adresi girersen canlı araç verisi ve OBD kayıtları aynı Wi-Fi ağındaki <strong>kendi bilgisayarındaki</strong> EGEA programına gönderilir. Bu aktarım yerel ağda ve şifresiz HTTP ile yapılır; yalnızca güvendiğin kendi ev/ofis ağında kullan.</li>
+<li><strong>Bulut senkronu (isteğe bağlı, varsayılan KAPALI):</strong> Ayarlar &gt; PC bağlantısı bölümünden <strong>sen açarsan</strong>; canlı araç değerleri, son 50 seferin özeti ve rotası (başlangıç/bitiş ve rota noktaları konumları dahil), sağlık puanları, istek üzerine ham OBD kayıtları ve parolayla şifrelediğin yedek, geliştiricinin yönettiği <strong>Google Firebase Realtime Database</strong> projesine HTTPS ile yüklenir. Her kurulum kendine ait, tahmin edilemez rastgele bir anahtar altında saklanır. Veriler analiz, reklam veya başka amaçla kullanılmaz; yalnızca senin PC programınla senkron ve yedek içindir. <strong>Kapatabilir ve "Buluttaki verilerimi sil" ile tüm bulut verini silebilirsin.</strong></li>
+<li><strong>Android Auto / Google Asistan:</strong> Araç ekranında gösterilen içerik Android Auto aracılığıyla cihazın içinde taşınır; EGEA Araç bunu ayrıca bir sunucuya göndermez.</li>
+</ol>
+<h2>4. İzinler</h2>
+<ul>
+<li><strong>Konum</strong> ve <strong>arka plan konum</strong>: sefer kaydı, park yeri, yer uyarıları. Arka plan izni vermeden önce uygulama içinde ayrıca açıklama gösterilir; izin sistem ayarlarından istenildiği an geri alınabilir.</li>
+<li><strong>Bluetooth</strong>: OBD adaptörünü ve aracın Bluetooth bağlantısını bulmak/bağlanmak (tarama sonuçlarından konum türetilmez).</li>
+<li><strong>Bildirimler</strong> ve <strong>ön plan hizmeti</strong> (konum, bağlı cihaz): sefer sürerken kalıcı bildirim.</li>
+<li><strong>Takvim</strong>: günlük brifing (isteğe bağlı).</li>
+<li><strong>İnternet / ağ durumu</strong>: yukarıdaki 3. bölümdeki bağlantılar.</li>
+<li><strong>Açılışta başlat</strong>: yeniden başlatmadan sonra bağlantı durumunu sıfırlamak için.</li>
+</ul>
+<h2>5. Saklama ve silme</h2>
+<ul>
+<li>Telefondaki veriler uygulamayı kaldırdığında silinir. Ayrıca Android Ayarlar &gt; Uygulamalar &gt; EGEA Araç &gt; Depolama &gt; <strong>Verileri temizle</strong> ile silebilirsin.</li>
+<li>Google'ın otomatik yedeği ve cihazdan cihaza aktarma <strong>kapalıdır</strong>; uygulama verisi Google'a yedeklenmez. Veri taşımak için uygulamanın kendi <strong>parolalı AES-256 yedeğini</strong> kullanabilirsin. Yedek ve dışa aktarma dosyaları (Yedekler/İndirilenler klasörü) sen silene kadar kalır.</li>
+<li>Bulut verisini uygulamadan silebilirsin (Ayarlar &gt; PC bağlantısı &gt; Buluttaki verilerimi sil). Hesap oluşturulmadığı için ayrı bir hesap silme süreci yoktur.</li>
+</ul>
+<h2>6. Güvenlik</h2>
+<ul>
+<li>Gmail adresi/parolası ve yedek parolası gibi kimlik bilgileri Android Keystore (donanım destekli AES-256-GCM) ile şifreli saklanır.</li>
+<li>Yedekler PBKDF2 + AES-256-GCM ile şifrelenir; parolayı kaybedersen kimse geri yükleyemez.</li>
+<li>Dış bağlantıların tamamı HTTPS/TLS kullanır; tek istisna, senin yerel ağındaki kendi bilgisayarına isteğe bağlı gönderimdir (3. madde, 4. başlık).</li>
+<li>Hiçbir sistem %100 güvenli değildir; bulut anahtarını kimseyle paylaşma.</li>
+</ul>
+<h2>7. Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir ve 18 yaşından küçüklerden bilerek veri toplamaz.</p>
+<h2>8. Haklarını nasıl kullanırsın?</h2>
+<p>Veriler büyük ölçüde yalnızca senin telefonunda olduğundan erişme, düzeltme ve silme işlemlerini doğrudan uygulamadan veya telefon ayarlarından yapabilirsin. Bulut senkronunu açtıysan buluttaki verini uygulamadan silebilirsin. 6698 sayılı KVKK veya GDPR kapsamındaki taleplerin için aşağıdaki adresten ulaşabilirsin.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politika güncellenirse yeni tarih ve sürüm numarasıyla bu sayfada yayınlanır; önemli değişiklikler uygulama güncellemesinde de duyurulur.</p>
+<h2>10. İletişim</h2>
+<p>Geliştirici iletişim adresi: <strong>EGEA Araç'ın Google Play mağaza sayfasında "Geliştirici iletişim bilgileri" bölümünde listelenen e-posta adresi.</strong></p>
+<hr />
+<h2>English summary</h2>
+<p><strong>EGEA Araç</strong> (<code>com.fmndigital.obdegea</code>) is an OBD-II vehicle companion app. It stores your data <strong>on your phone</strong>; there are no ads, analytics or tracking SDKs, and no account is required. <strong>Cloud sync is off by default</strong> and only works if you turn it on in Settings; you can turn it off and delete your cloud data at any time.</p>
+<p>Data processed: precise/approximate location (trips, parking place, place alerts; background location only for automatic trip recording when the phone connects to the car's Bluetooth), Bluetooth device name/address, vehicle (OBD) data, optional calendar read (daily briefing, read-only and not stored), optional parking photo, optional Gmail address/app password (to e-mail your own monthly report directly through Google's SMTP server; stored encrypted with Android Keystore), optional media-notification access (to show/control music; other notification content is not read).</p>
+<p>Data leaving the device: (1) approximate location (≈1 km precision) to Open-Meteo for weather; (2) the map screen loads the Leaflet library (unpkg.com, integrity-checked) and OpenStreetMap tiles, which can see your IP address and the viewed map area but never receive your route points; (3) optional e-mail via smtp.gmail.com; (4) optional unencrypted HTTP transfer to your own PC on your local network; (5) optional cloud sync to a Google Firebase Realtime Database project operated by the developer, under a random per-install key, only if you enable it (live vehicle values, last 50 trips incl. route points, health scores, raw OBD logs on request, encrypted backup). We do not sell data or use it for advertising. Google backup and device-to-device transfer are disabled. Data is deleted when you uninstall the app or use Android's "Clear data"; cloud data can be deleted in-app. The app is not directed at children. Contact: the developer e-mail address listed on the app's Google Play page.</p>
+</main></body></html>
